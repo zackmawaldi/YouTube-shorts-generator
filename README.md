@@ -49,6 +49,22 @@ If you're super new to coding/python, and don't know how to run a script by `pyt
 
 ---
 
+### Multi-Platform Publishing (Optional)
+
+Want to also publish to TikTok and Instagram? Use [Upload-Post](https://upload-post.com) to upload to multiple platforms at once:
+
+```bash
+curl -X POST https://api.upload-post.com/upload \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -F "video=@output_video.mp4" \
+  -F "title=Reddit Short" \
+  -F "platforms=tiktok,youtube,instagram"
+```
+
+Upload-Post provides a single API to publish videos across all major platforms. [Get your API key here](https://upload-post.com).
+
+---
+
 ### Issues / contributions and pull requests
 If you're having any issues: feel free to create an issue request, and/or join this project's discord server.
 If you'd like to contribute, feel free to start a pull request! (and maybe join the server so it's easier to communicate :) )
